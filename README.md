@@ -2,7 +2,8 @@
 
 ## @Todo
 - `./my_app` in project vs. `./app` inside container
-
+- WIP cleanup documentation
+- options to auto-add stuff like User + Auth
 
 
 ## Structure
